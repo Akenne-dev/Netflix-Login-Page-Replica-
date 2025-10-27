@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="shortcut icon" href="https://images.icon-icons.com/2699/PNG/512/netflix_logo_icon_170919.png"
+        type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(https://t3.ftcdn.net/jpg/08/68/51/04/360_F_868510427_vsvN67LV1zSmLMyXMOFG05tRCmTAj1xL.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 80vh;
+            margin-top: 30px;
+        }
+
+        .whole-page {
+            background-color: rgba(9, 3, 0, 0.445);
+            width: 35%;
+            border: 1px solid #8bcef7;
+            margin: 15px;
+            border-radius: 25px;
+        }
+
+        .whole-form {
+            width: 95%;
+            padding: 50px;
+        }
+
+        h1 {
+            color: white;
+            font-size: 32px;
+            font-weight: 700;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .email {
+            width: 90%;
+            height: 50px;
+            border-radius: 10px;
+            background-color: transparent;
+            border: 1px solid grey;
+            color: white;
+            font-size: 18px;
+            padding-left: 10px;
+        }
+
+        .password-container {
+            position: relative;
+            width: 90%;
+        }
+
+        #pass {
+            width: 100%;
+            height: 50px;
+            border-radius: 10px;
+            background-color: transparent;
+            border: 1px solid grey;
+            color: white;
+            font-size: 18px;
+            padding-left: 10px;
+            padding-right: 45px;
+        }
+
+        .toggle-btn {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+            color: white;
+        }
+
+        .toggle-btn:focus {
+            outline: none;
+        }
+
+        .sign-in {
+            width: 90%;
+            height: 40px;
+            border-radius: 10px;
+            background-color: red;
+            border: 1px solid red;
+            color: white;
+        }
+
+        .sign-in:hover {
+            background-color: rgba(139, 11, 11, 0.748);
+        }
+
+        .or {
+            font-size: 16px;
+            font-weight: 400;
+            color: grey;
+        }
+
+        .code-btn {
+            width: 90%;
+            height: 40px;
+            border-radius: 10px;
+            background-color: transparent;
+            border: 1px solid red;
+            color: white;
+        }
+
+        .code-btn:hover {
+            background-color: rgba(128, 128, 128, 0.321);
+        }
+
+        .fg-pass {
+            color: white;
+            text-decoration: underline;
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .remem {
+            font-size: 16px;
+            font-weight: 400;
+            color: white;
+            margin: 10px;
+        }
+
+        .new-to {
+            color: rgb(173, 172, 172);
+            font-weight: 500;
+            font-size: 19px;
+        }
+
+        .ref-blue {
+            color: white;
+            text-decoration: none;
+        }
+
+        .ref-blue:hover {
+            text-decoration: underline;
+        }
+
+        .protected {
+            color: white;
+        }
+
+        .learn-more1 {
+            color: #226adc;
+        }
+@media (max-width: 400px) {
+    html, body {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        margin-top: 5px; 
+    }
+
+    .whole-page {
+        width: 95%;
+        margin: 0 auto;
+        padding: 15px;
+    }
+
+    .whole-form {
+        padding: 20px; 
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    input,
+    button {
+        font-size: 14px;
+        height: 30px; 
+    }
+
+    .remem {
+        font-size: 13px;
+    }
+    .line{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+
+        @media (max-width: 768px) {
+            .whole-page {
+                width: 87%;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1200px) {
+            .whole-page {
+                width: 50%;
+            }
+        }
+
+        @media (min-width: 1400px) {
+            .whole-page {
+                width: 30%;
+                max-width: 600px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <form action="">
+            <div class="whole-page">
+                <div class="whole-form">
+                    <h1>Sign in</h1><br><br>
+
+                    <div>
+                        <input class="email" type="email" placeholder="Email or mobile number">
+                    </div><br>
+
+                    <div class="password-container">
+                        <input type="password" id="pass" placeholder="Enter Password">
+                        <button type="button" class="toggle-btn" onclick="showPass()">👁️</button>
+                    </div><br>
+
+                    <button class="sign-in">Sign in</button><br><br>
+                    <p class="or">OR</p><br>
+                    <div><button class="code-btn">Use a Sign-In Code</button></div><br>
+                    <div><a href="" class="fg-pass">Forgot password?</a></div><br>
+                    <span class="line"><input class="checkbox" type="checkbox"><label for="" class="remem">Remember me</label></span><br><br>
+                    <div><span class="new-to">New to Netflix <a href="" class="ref-blue">Sign up now.</a></span></div>
+                    <br>
+                    <p class="protected">This page is protected by Google reCAPTCHA to ensure you're not a bot.</p><br>
+                    <a href="" class="learn-more1">Learn more.</a>
+                </div>
+            </div>
+        </form>
+    </center>
+
+    <script>
+        function showPass() {
+            let pass = document.getElementById('pass');
+            let btn = event.target;
+
+            if (pass.type === "password") {
+                pass.type = "text";
+                btn.textContent = "🙈";
+            } else {
+                pass.type = "password";
+                btn.textContent = "👁️";
+            }
+        }
+    </script>
+</body>
+
+</html>
